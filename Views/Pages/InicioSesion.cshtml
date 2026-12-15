@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Inicio de sesión</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil">
+      <header class="barra-superior-app"><a class="accion-icono" href="/Pages/Bienvenida">‹</a><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><span></span></header>
+      <section class="contenido-app">
+        <h1 class="titulo-vista">Qué bueno verte</h1><p class="descripcion-vista">Ingresa y deja que preparemos tu favorito.</p>
+        <div class="foto-banner" aria-label="Espacio reservado para fotografía de café"></div>
+        <form method="post" action="/Pages/InicioSesion" id="form-sesion">
+          @Html.AntiForgeryToken()
+          @if (ViewData["ErrorFormulario"] is string error)
+          {
+              <p class="aviso error" role="alert">@error</p>
+          }
+        <div class="campo-formulario"><label for="correo-sesion">Correo electrónico</label><input id="correo-sesion" name="correo" type="email" autocomplete="username" maxlength="100" required placeholder="tucorreo@@ejemplo.com"></div>
+        <div class="campo-formulario"><label for="clave-sesion">Contraseña</label><input id="clave-sesion" name="contrasena" type="password" maxlength="100" autocomplete="current-password" required placeholder="Tu contraseña"></div>
+        <button id="acceso-sesion" class="boton-principal" type="submit">Ingresar</button>
+        </form>
+        <a class="boton-secundario" href="/Pages/Categorias">Continuar como invitado</a>
+        <p class="nota-formulario">¿Aún no tienes cuenta? <a href="/Pages/Registro">Regístrate</a></p>
+      </section>
+    </main>
+    <p id="aviso" class="aviso" hidden role="status"></p>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

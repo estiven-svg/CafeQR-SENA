@@ -1,0 +1,22 @@
+@{ var cliente = ViewData["Cliente"] as CafeteriaQr.Api.DTOs.ClienteDto; }
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Inicio</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil">
+      <header class="barra-superior-app"><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><a class="chip-mesa" href="/Pages/Carrito">Elegir mesa</a></header>
+      <section class="contenido-app">
+        <div class="saludo"><div><h1 id="saludo">@(cliente is null ? "Bienvenido" : $"Hola, {cliente.Nombre}")</h1><p>Hoy es un buen día para un buen café.</p></div><span>☀</span></div>
+        <input id="buscar-producto" class="buscador" placeholder="Busca tu producto favorito" aria-label="Buscar producto">
+        <div class="seccion-titulo"><h2>¿Qué se te antoja?</h2></div>
+        <div id="filtros" class="filtro"></div>
+        <div class="seccion-titulo"><h2>Productos</h2></div>
+        <p id="aviso" class="aviso" hidden role="status"></p><div id="lista-productos" class="lista-productos"><p role="status">Cargando…</p></div>
+      </section>
+      <nav class="navegacion-inferior"><a class="activo" href="/Pages/Inicio"><span>⌂</span>Inicio</a><a href="/Pages/Categorias"><span>⊞</span>Categorías</a><a href="/Pages/Carrito"><span>▣</span>Carrito</a><a href="/Pages/Perfil"><span>♙</span>Perfil</a></nav>
+    </main>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Categorías</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil">
+      <header class="barra-superior-app"><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><a class="chip-mesa" href="/Pages/Carrito">Elegir mesa</a></header>
+      <section class="contenido-app">
+        <h1 class="titulo-vista">Explora el menú</h1><p class="descripcion-vista">Todo preparado para que disfrutes.</p>
+        <input id="buscar-producto" class="buscador" placeholder="Busca un producto" aria-label="Buscar producto">
+        <div id="filtros" class="filtro"></div>
+        <p id="aviso" class="aviso" hidden role="status"></p><div id="lista-productos" class="lista-productos"><p role="status">Cargando…</p></div>
+      </section>
+      <nav class="navegacion-inferior"><a href="/Pages/Inicio"><span>⌂</span>Inicio</a><a class="activo" href="/Pages/Categorias"><span>⊞</span>Categorías</a><a href="/Pages/Carrito"><span>▣</span>Carrito</a><a href="/Pages/Perfil"><span>♙</span>Perfil</a></nav>
+    </main>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

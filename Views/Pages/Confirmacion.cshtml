@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Pedido confirmado</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil"><header class="barra-superior-app"><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><a class="chip-mesa" href="/Pages/Carrito">Elegir mesa</a></header>
+      <section class="contenido-app confirmacion"><div class="check">✓</div><h1 class="titulo-vista">Pedido</h1><p class="descripcion-vista">Consultando el pedido…</p>
+        <article class="tarjeta-resumen" hidden><small>TU PEDIDO</small><div id="numero-pedido" class="codigo-pedido">#----</div><div class="zona-mesa"><span id="mesa-pedido"></span></div><div id="detalle-pedido"></div><div class="fila-total final"><span>Total del pedido</span><span id="total-pedido">$0</span></div></article>
+        <a class="boton-principal" href="/Pages/Perfil">Ver mis pedidos</a></section>
+      <nav class="navegacion-inferior"><a href="/Pages/Inicio"><span>⌂</span>Inicio</a><a href="/Pages/Categorias"><span>⊞</span>Categorías</a><a href="/Pages/Carrito"><span>▣</span>Carrito</a><a href="/Pages/Perfil"><span>♙</span>Perfil</a></nav></main>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

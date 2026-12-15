@@ -1,0 +1,27 @@
+@{ var cliente = ViewData["Cliente"] as CafeteriaQr.Api.DTOs.ClienteDto; }
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Perfil</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil"><header class="barra-superior-app"><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><a class="chip-mesa" href="/Pages/Carrito">Elegir mesa</a></header>
+      <section class="contenido-app"><h1 class="titulo-vista">Mi perfil</h1><section class="perfil-encabezado"><div class="foto-perfil"></div><div><strong data-cliente-nombre>@(cliente?.Nombre ?? "Invitado")</strong><span data-cliente-correo>@(cliente?.Correo ?? "Inicia sesión para consultar tus pedidos")</span></div></section>
+        <p id="aviso" class="aviso" hidden role="status"></p>
+        @if (cliente is null)
+        {
+            <a id="entrar-perfil" class="boton-secundario" href="/Pages/InicioSesion">Iniciar sesión</a>
+        }
+        else
+        {
+            <form method="post" action="/Pages/CerrarSesion">
+                @Html.AntiForgeryToken()
+                <button id="cerrar-sesion" class="boton-secundario" type="submit">Cerrar sesión</button>
+            </form>
+        }
+        <h2>Mis pedidos</h2>
+        <div id="historial-pedidos" class="lista-productos"><p role="status">Cargando…</p></div></section>
+      <nav class="navegacion-inferior"><a href="/Pages/Inicio"><span>⌂</span>Inicio</a><a href="/Pages/Categorias"><span>⊞</span>Categorías</a><a href="/Pages/Carrito"><span>▣</span>Carrito</a><a class="activo" href="/Pages/Perfil"><span>♙</span>Perfil</a></nav></main>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

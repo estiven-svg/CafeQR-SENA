@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cafetería QR | Carrito</title><link rel="stylesheet" href="~/css/interfaz.css" asp-append-version="true"></head>
+  <body>
+    <main class="vista-movil">
+      <header class="barra-superior-app"><div class="marca-app"><span class="marca-icono">♨</span><strong>Cafetería QR</strong></div><a class="chip-mesa" href="/Pages/Carrito">Elegir mesa</a></header>
+      <section class="contenido-app">
+        <h1 class="titulo-vista">Tu carrito</h1><p class="descripcion-vista">Revisa tus productos y elige una mesa.</p>
+        <div class="zona-mesa"><label for="mesa">Mesa</label><select id="mesa" disabled><option value="">Cargando mesas…</option></select></div>
+        <div id="lista-carrito" class="lista-productos"><p role="status">Cargando…</p></div>
+        <div class="totales"><div class="fila-total"><span>Subtotal · <b id="unidades">0</b> unidades</span><strong id="subtotal">$0</strong></div><div class="fila-total final"><span>Total</span><span id="total">$0</span></div></div>
+        <p id="aviso" class="aviso" hidden role="status"></p>
+        <button id="confirmar-pedido" disabled class="boton-principal" type="button">Confirmar pedido</button>
+      </section>
+      <nav class="navegacion-inferior"><a href="/Pages/Inicio"><span>⌂</span>Inicio</a><a href="/Pages/Categorias"><span>⊞</span>Categorías</a><a class="activo" href="/Pages/Carrito"><span>▣</span>Carrito</a><a href="/Pages/Perfil"><span>♙</span>Perfil</a></nav>
+    </main>
+    <script src="~/js/cafe.js" asp-append-version="true"></script>
+  </body>
+</html>
+
+

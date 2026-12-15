@@ -1,0 +1,35 @@
+# Visual Studio y archivos por usuario
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Compilación, restauración y resultados de pruebas
+[Bb]in/
+[Oo]bj/
+.dotnet-cli/
+TestResults/
+artifacts/
+*.binlog
+
+# Cachés y archivos locales
+*.cache
+*.tmp
+*.log
+*.swp
+Thumbs.db
+.DS_Store
+NuGet.Local.config
+.env
+.env.*
+!.env.example
+
+# Bases locales, respaldos y paquetes de entrega
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+*.zip
+*.pubxml.user
+
